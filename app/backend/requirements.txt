@@ -54,9 +54,9 @@ azure-identity==1.17.1
     #   -r requirements.in
     #   azure-monitor-opentelemetry-exporter
     #   msgraph-sdk
-azure-monitor-opentelemetry==1.8.1
+azure-monitor-opentelemetry==1.8.2
     # via -r requirements.in
-azure-monitor-opentelemetry-exporter==1.0.0b44
+azure-monitor-opentelemetry-exporter==1.0.0b45
     # via azure-monitor-opentelemetry
 azure-search-documents==11.7.0b1
     # via -r requirements.in
@@ -265,7 +265,7 @@ opentelemetry-instrumentation-flask==0.59b0
     # via azure-monitor-opentelemetry
 opentelemetry-instrumentation-httpx==0.59b0
     # via -r requirements.in
-opentelemetry-instrumentation-openai==0.47.5
+opentelemetry-instrumentation-openai==0.48.0
     # via -r requirements.in
 opentelemetry-instrumentation-psycopg2==0.59b0
     # via azure-monitor-opentelemetry
